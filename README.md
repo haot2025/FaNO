@@ -63,6 +63,13 @@ We thank the authors of these datasets and benchmarks for making their resources
 
 ## Citation
 
-The manuscript is currently under review.
+If you find our work useful in your research, please consider citing:
 
-Citation information will be updated after the preprint becomes publicly available.
+```bibtex
+@article{tang2026factorized,
+  title={Factorized Neural Operators Decompose Dynamic and Persistent Responses},
+  author={Tang, Hao and Duan, Yuechen and Zhu, Jiongyu and Feng, Zimeng and Li, Hao and Li, Chao},
+  journal={arXiv preprint arXiv:2606.16900},
+  year={2026}
+}
+```
